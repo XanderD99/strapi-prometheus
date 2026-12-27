@@ -51,7 +51,6 @@
     "typescript": "^7.0.2"
   },
   "peerDependencies": {
-    "@strapi/sdk-plugin": "^6.1.1",
     "@strapi/strapi": "^5.57.0",
     "@strapi/utils": "^5.57.0"
   },
