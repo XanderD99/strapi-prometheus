@@ -1,6 +1,6 @@
 {
   "name": "strapi-prometheus",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "A powerful Strapi plugin that adds comprehensive Prometheus metrics to monitor your API performance, system resources, and application behavior using @prometheus-io/client.",
   "keywords": [
     "strapi",
@@ -51,7 +51,6 @@
     "typescript": "^7.0.2"
   },
   "peerDependencies": {
-    "@strapi/sdk-plugin": "^6.1.1",
     "@strapi/strapi": "^5.57.0",
     "@strapi/utils": "^5.57.0"
   },
