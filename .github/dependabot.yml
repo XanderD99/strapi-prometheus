@@ -13,6 +13,10 @@ updates:
       dev-tooling:
         exclude-patterns: ['@strapi/*']
         update-types: [minor, patch]
+    ignore:
+      # vite-plugin-dts, used by @strapi/sdk-plugin to build, crashes on TypeScript 7
+      - dependency-name: typescript
+        versions: ['>=7']
 
   - package-ecosystem: github-actions
     directory: /
